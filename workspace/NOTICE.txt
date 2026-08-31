@@ -1,0 +1,1 @@
+The binary workspace archives are being staged separately so the repository remains usable for future controlled edits.
