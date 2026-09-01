@@ -1,0 +1,6 @@
+{
+  "name":"artraccoon-random","version":"1.0.0","private":true,"type":"module",
+  "scripts":{"dev":"vite","check":"tsc --noEmit","test":"vitest run","build":"npm run check && vite build","mobile:sync":"npm run build && npx cap sync android","mobile:build":"npm run mobile:sync && cd android && ./gradlew assembleDebug"},
+  "dependencies":{"@capacitor/android":"^7.4.3","@capacitor/clipboard":"^7.0.2","@capacitor/core":"^7.4.3","@capacitor/filesystem":"^7.1.4","@capacitor/share":"^7.0.2"},
+  "devDependencies":{"@capacitor/cli":"^7.4.3","typescript":"^5.7.3","vite":"^6.1.0","vitest":"^3.0.7"}
+}
