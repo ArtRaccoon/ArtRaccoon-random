@@ -1,27 +1,23 @@
-# ArtRaccoon
+# ArtRaccoon Random
 
-Standalone ArtRaccoon prompt atelier. The project is being extracted from its original Grok Build workspace and rebuilt as an independent, offline-first application.
+A standalone, offline-first prompt atelier. It has no Grok runtime, account, backend, or required network request. The local Prompt Engine combines roster characters (including Stefan), editable content pools, locks, heat, presets, history, and backup/import.
 
-## Product
+## Development
 
-ArtRaccoon is a prompt construction atelier for AI-art workflows. Its core is the local prompt engine, character roster, scene/action/clothing pools, heat controls, locks, presets and history.
+```bash
+npm install
+npm run dev
+npm run check
+npm test
+npm run build
+```
 
-## Standalone goals
+## Android / Capacitor
 
-- No Grok runtime dependency.
-- No mandatory account or backend.
-- Prompt generation works offline.
-- Local history and presets are first-class data.
-- Android APK distribution through Capacitor.
-- Web/PWA remains a secondary target.
+```bash
+npm install
+npx cap add android
+npm run mobile:build
+```
 
-## Repository layout
-
-- `src/lib/prompt/` - prompt engine and pools.
-- `src/components/` - atelier, constructor, roster and result UI.
-- `src/store/` - persistent local application state.
-- `src/data/` - character and content data.
-- `public/` - bundled visual assets.
-- `mobile/` - Capacitor Android wrapper.
-
-The original source archive is retained under `workspace/grok-workspace-source.zip` as a recovery snapshot.
+This produces `android/app/build/outputs/apk/debug/app-debug.apk` only after the Android build actually succeeds. See [the migration audit](docs/MIGRATION_AUDIT.md) for the source-recovery result and current environment blockers.
